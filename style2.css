@@ -1,0 +1,135 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* ================= HEADER ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #111;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img {
+    width: 40px;
+}
+
+.brand h1 {
+    font-family: 'Michroma', sans-serif;
+    font-size: 20px;
+}
+
+/* LINKS */
+.links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #ccc;
+}
+
+.links a:hover {
+    color: white;
+}
+
+/* SEARCH */
+.search input {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* BUTTONS */
+.btn button {
+    padding: 8px 14px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.primary {
+    background: #1db954;
+    color: white;
+}
+
+/* ================= SECTIONS ================= */
+main {
+    padding: 30px;
+}
+
+.songs-section h2 {
+    margin-bottom: 20px;
+}
+
+/* GRID LAYOUT */
+.songs-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* ================= CARD ================= */
+.song-card {
+    background: #181818;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.song-card:hover {
+    transform: scale(1.03);
+}
+
+/* THUMBNAIL */
+.song-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* TITLE */
+.song-card h3 {
+    font-size: 16px;
+}
+
+.song-card p {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+/* AUDIO PLAYER */
+audio {
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .songs-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .songs-container {
+        grid-template-columns: 1fr;
+    }
+}

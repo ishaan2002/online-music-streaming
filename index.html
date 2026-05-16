@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musify</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Supermercado+One&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <img src="assets/logo3.png" alt="Logo_Image">
+            <h1 class="michroma-regular">Musify By Ishaan</h1>
+        </div>
+
+        <div class="links">
+            <a href="#">Music</a>
+            <a href="#">Podcasts</a>
+            <a href="#">Pro</a>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Search for songs..." aria-label="Search for songs">
+        </div>
+
+        <div class="btn">
+            <button class="login">Log In</button>
+            <button class="signup">Sign Up</button>
+        </div>
+    </header>
+
+    <main>
+        <p class="library-note">Welcome to musify by Ishaan</p>
+
+        <section class="songs-section">
+            <div class="section-heading">
+                <p class="section-kicker">Fresh this week</p>
+                <h2 class="section-title">Trending Songs</h2>
+            </div>
+
+            <div class="songs-container">
+                <article class="song-card">
+                    <div class="card-art art-sunrise">
+                        <span class="card-badge">Top Pick</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Maahi</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">3:42</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio controls>
+                        <source src="https://drive.google.com/uc?export=download&id=1_7IkWN7BcbUPZHRjUFrR69TIjCYh-h6k"
+                            type="audio/mpeg">
+                        Your browser does not support audio
+                    </audio>
+                </article>
+
+                <article class="song-card">
+                    <div class="card-art art-berry">
+                        <span class="card-badge">New Wave</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">City Lights</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">4:05</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+
+                <article class="song-card">
+                    <div class="card-art art-cobalt">
+                        <span class="card-badge">Pop Pulse</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Afterglow Run</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">2:58</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+            </div>
+        </section>
+
+        <section class="songs-section">
+            <div class="section-heading">
+                <p class="section-kicker">Back to classics</p>
+                <h2 class="section-title">Old Is Gold</h2>
+            </div>
+
+            <div class="songs-container">
+                <article class="song-card">
+                    <div class="card-art art-amber">
+                        <span class="card-badge">Evergreen</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Golden Vinyl</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">4:31</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+
+                <article class="song-card">
+                    <div class="card-art art-olive">
+                        <span class="card-badge">Classic</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Memory Lane</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">3:47</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+
+                <article class="song-card">
+                    <div class="card-art art-plum">
+                        <span class="card-badge">Retro</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Velvet Radio</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">5:02</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+            </div>
+        </section>
+
+        <section class="songs-section">
+            <div class="section-heading">
+                <p class="section-kicker">Peaceful listening</p>
+                <h2 class="section-title">Devotional Songs</h2>
+            </div>
+
+            <div class="songs-container">
+                <article class="song-card">
+                    <div class="card-art art-saffron">
+                        <span class="card-badge">Peaceful</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Morning Aarti</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">6:08</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+
+                <article class="song-card">
+                    <div class="card-art art-emerald">
+                        <span class="card-badge">Meditation</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Temple Bells</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">4:26</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+
+                <article class="song-card">
+                    <div class="card-art art-indigo">
+                        <span class="card-badge">Soulful</span>
+                        <div class="card-wave" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="song-title">Sacred River</h3>
+                            <p class="artist-name">Artist Name</p>
+                        </div>
+                        <span class="song-length">5:11</span>
+                    </div>
+                    <!-- Paste your Google Drive MP3 link into the src value below -->
+                    <audio class="song-player" controls preload="none">
+                        <source src="replace-with-drive-link.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
+</body>
+
+</html>
